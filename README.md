@@ -33,8 +33,6 @@ Mi objetivo es aprender, experimentar y desarrollar habilidades relacionadas con
 |:---:|:---|:---:|
 | 💜 Prácticas | Ejercicios realizados en clase | [Explorar](./Practicas/) |
 | 💙 Tareas | Actividades y trabajos académicos | [Explorar](./Tareas/) |
-| 🔴 Operación NOT | Ejercicio de lógica computacional | [Abrir notebook](./Operación_logica_NOT.ipynb) |
-| 🔵 Operación OR | Ejercicio de lógica computacional | [Abrir notebook](./Operación_logica_OR.ipynb) |
 
 </div>
 
