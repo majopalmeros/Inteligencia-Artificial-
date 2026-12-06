@@ -107,7 +107,7 @@ flowchart TD
 
 ### 💜 Explorando nuevas tecnologías
 
-</div>
+<div align="center">
 
   <img src="IMAGEN.png" width="700">
-</p>
+</div>
