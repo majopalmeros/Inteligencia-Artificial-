@@ -8,7 +8,7 @@
 ### Explorando el mundo de la Inteligencia Artificial mediante código y experimentación.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mi%20repositorio-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/majopalmeros/Inteligencia-Artificial-)
-[![Python](https://img.shields.io/badge/Aprendizaje-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Aprendizaje-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://miguelevangelista.gitbook.io/notas-de-redes-neuronales/redes-neuronales-arquitecturas-modernas/redes-neuronales-recurentes/ejemplos/predecir-el-precio-de-bitcoin)
 [![Colab](https://img.shields.io/badge/Entorno-Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
 </div>
