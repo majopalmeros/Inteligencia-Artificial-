@@ -97,3 +97,55 @@ flowchart TD
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:7027C9,100:16002B&height=120&section=footer" width="100%" />
 
 </div>
+
+
+## 🌌 Nuestro universo tecnológico
+
+<div align="center">
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000&auto=format&fit=crop&q=85" width="90%" alt="Inteligencia artificial"/>
+
+### 💜 Explorando nuevas tecnologías
+
+</div>
+
+---
+
+## 🧠 Inteligencia Artificial
+
+<div align="center">
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&auto=format&fit=crop&q=85" width="75%" alt="Robótica e inteligencia artificial"/>
+
+</div>
+
+La inteligencia artificial nos permite explorar nuevas formas de resolver problemas mediante algoritmos, programación y aprendizaje automático.
+
+---
+
+## 💻 Desarrollo y programación
+
+<div align="center">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=85" width="85%" alt="Tecnología y circuitos"/>
+
+</div>
+
+---
+
+## 🔮 Ciencia de datos y aprendizaje
+
+<div align="center">
+
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&auto=format&fit=crop&q=85" width="85%" alt="Centro de datos"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:16002B,50:7027C9,100:00C2FF&height=100&section=footer&text=CREANDO%20EL%20FUTURO&fontColor=FFFFFF&fontSize=25" width="100%"/>
+
+</div>
+
