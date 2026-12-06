@@ -109,16 +109,5 @@ flowchart TD
 
 </div>
 
----
-
-## 🧠 Inteligencia Artificial
-
-<div align="center">
-
-<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&auto=format&fit=crop&q=85" width="75%" alt="Robótica e inteligencia artificial"/>
-
-</div>
-
-<p align="center">
   <img src="IMAGEN.png" width="700">
 </p>
